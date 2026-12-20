@@ -5,8 +5,6 @@ This repository will contain data scraped from [De Kamer](https://www.dekamer.be
 ## Contents
 
 - **Data** — datasets scraped from De Kamer.
+- **Audio** — transcribed with https://github.com/bnosac/audio.cohere
 - **Training procedures** — scripts and documentation for training models on the scraped data.
 
-## Status
-
-Work in progress. Data collection and training pipelines are under active development.
